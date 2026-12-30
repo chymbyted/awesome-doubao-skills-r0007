@@ -20,9 +20,9 @@ Create new skills, modify and improve existing skills, and measure skill perform
 
 Theme toolkit for styling documents, slides and reports with curated color palettes and font pairings.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0007-p131)
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p150)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0007-p131/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p150/releases/latest/download/skill.zip)
 ## brand-guidelines
 
 按品牌规范（brand guidelines）为文档与页面统一配色和字体样式
