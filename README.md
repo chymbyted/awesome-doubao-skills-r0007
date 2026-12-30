@@ -3,11 +3,11 @@ Third-party skill listings
 
 ## internal-comms
 
-Internal communications templates and guidelines for 3P updates, company newsletters, FAQ answers, status reports, review notes and leadership updates.
+Internal communications templates and guidelines for 3P updates, company newsletters, FAQ answers, status reports and weekly team updates.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0007-p74)
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p103)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0007-p74/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p103/releases/latest/download/skill.zip)
 ## skill-creator
 
 Create new skills, modify and improve existing skills, and measure skill performance. A third-party skill for authoring and packaging team skills.
