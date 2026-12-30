@@ -25,8 +25,8 @@ Theme toolkit for styling documents, slides and reports with curated color palet
 [安装 Skill](https://github.com/chymbyted/skill-r0007-p150/releases/latest/download/skill.zip)
 ## brand-guidelines
 
-按品牌规范（brand guidelines）为文档与页面统一配色和字体样式
+Applies Anthropic's official brand colors and typography to documents, slides and HTML artifacts. Use when brand colors or style guidelines apply.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0007-p119)
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p166)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0007-p119/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p166/releases/latest/download/skill.zip)
