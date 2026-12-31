@@ -3,11 +3,11 @@ Third-party skill listings
 
 ## internal-comms
 
-internal-comms：写团队内部说明、汇报、公告、FAQ 等内部沟通文档的写作规范与模板（Anthropic 官方技能包原样）
+internal-comms：写团队内部说明、汇报、公告、FAQ 等内部沟通文档的写作规范与模板
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0007-p179)
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p221)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0007-p179/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p221/releases/latest/download/skill.zip)
 ## skill-creator
 
 Create new skills, modify and improve existing skills, and measure skill performance. A third-party skill for authoring and packaging team skills.
