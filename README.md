@@ -30,3 +30,11 @@ Applies Anthropic's official brand colors and typography to documents, slides an
 [Skill 仓库](https://github.com/chymbyted/skill-r0007-p166)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0007-p166/releases/latest/download/skill.zip)
+
+## canvas-design
+
+canvas-design — 静态视觉设计（海报 / 招贴 / 封面 / 邀请函）。先用设计哲学立项，再把理念落到单页 PNG 或 PDF 成品；随包附带 54 个开放授权的展示字体（canvas-fonts/），可直接用于排版。适合做需要打印张贴的竖版海报。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p257)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p257/releases/latest/download/skill.zip)
