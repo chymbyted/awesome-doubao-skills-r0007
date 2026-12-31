@@ -38,3 +38,11 @@ canvas-design — 静态视觉设计（海报 / 招贴 / 封面 / 邀请函）�
 [Skill 仓库](https://github.com/chymbyted/skill-r0007-p257)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0007-p257/releases/latest/download/skill.zip)
+
+## ledger-sheet
+
+Spreadsheet ledger skill (xlsx): create, clean and validate local inventory and checksum workbooks from folder contents.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p271)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p271/releases/latest/download/skill.zip)
