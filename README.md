@@ -18,11 +18,11 @@ Create new skills, modify and improve existing skills, and measure skill perform
 
 ## theme-factory
 
-Toolkit for styling artifacts with a theme: 10 pre-set color and font themes for slides, documents, reports and HTML pages.
+Theme styling toolkit for documents, slides and reports: apply a curated color and font theme to an artifact and generate a gallery preview card.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0007-p288)
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p315)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0007-p288/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p315/releases/latest/download/skill.zip)
 ## brand-guidelines
 
 Applies Anthropic's official brand colors and typography to documents, slides and HTML artifacts. Use when brand colors or style guidelines apply.
