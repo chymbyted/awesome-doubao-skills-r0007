@@ -46,3 +46,11 @@ canvas-design — 静态视觉设计（海报 / 招贴 / 封面 / 邀请函）�
 [Skill 仓库](https://github.com/chymbyted/skill-r0007-p301)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0007-p301/releases/latest/download/skill.zip)
+
+## docx
+
+Create, edit and review Word documents (.docx) with docx-js: structured headings, tables and page layout for review reports and memos.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0007-p345)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0007-p345/releases/latest/download/skill.zip)
